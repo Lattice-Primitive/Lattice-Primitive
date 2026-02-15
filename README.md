@@ -1,10 +1,11 @@
-## Hi there 👋
+## Abbout me 👋
+- 🔭 我目前正在做宠物互动产品硬件开发，致力于形成更好的人宠互动状态。
+- 🌱 我正在学带电机学，AGI,嵌入式系统，工作流。
+- 👯 我在寻找有同样对智能硬件感兴趣的小伙伴
+- 🤔 在cv视觉算法识别宠物动作方面需要合伙人
+- 📫 QQ：1191991338
 
 <!--
-**Lattice-Primitive/Lattice-Primitive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
